@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-11-28T14:44:10Z",
+  "generated_at": "2026-11-29T14:44:42Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Prima di cominciare: chi scrive, e come",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-premessa.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Canaan, Israele e Giuda: che cosa sappiamo dell'antichità (XIV secolo a.C. – 135 d.C.)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-antichita.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Dopo Roma: la terra e la diaspora (135–1517)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dopo-roma.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Quattro secoli ottomani: la terra, la diaspora e chi «c'era prima» (1517–1881)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-quattro-secoli-ottomani.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Promesse incrociate: come nacque il conflitto (1881–1922)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-promesse-incrociate.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Due nazionalismi, un Mandato (1922–1939)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-due-nazionalismi.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Dalla Shoah alla partizione (1939–1947)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dalla-shoah-alla-partizione.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "1948: Indipendenza e Nakba (1947–1949)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-1948-indipendenza-e-nakba.html",
+      "date": "29 novembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "Gli Awá di Arariboia e il dovere di proteggere chi non vuole essere trovato",
       "url": "https://iwillnotlookaway.org/s/it/nd-awa-arariboia.html",
@@ -13,62 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-nove-arsenali.html",
       "date": "21 novembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Tre firme contro la Corte: a Shenzhen Washington, Mosca e Pechino chiedono l'immunità per chi governa",
-      "url": "https://iwillnotlookaway.org/s/it/nd-cpi-shenzhen.html",
-      "date": "19 novembre 2026",
-      "category": "Attualità"
-    },
-    {
-      "title": "Due pesi, due misure, una legge",
-      "url": "https://iwillnotlookaway.org/s/it/op-due-pesi.html",
-      "date": "18 novembre 2026",
-      "category": "Opinione"
-    },
-    {
-      "title": "La legge che definisce l'antisemitismo: che cosa dice, che cosa non dice",
-      "url": "https://iwillnotlookaway.org/s/it/nd-legge-antisemitismo.html",
-      "date": "18 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Chi possiede le macchine? Le soluzioni, e chi resta fuori",
-      "url": "https://iwillnotlookaway.org/s/it/nd-chi-possiede-le-macchine-2.html",
-      "date": "17 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Chi possiede le macchine? I problemi: capitale, lavoro, energia, acqua",
-      "url": "https://iwillnotlookaway.org/s/it/nd-chi-possiede-le-macchine.html",
-      "date": "17 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Armi autonome, la settimana di Ginevra: gli Stati decidono se le macchine che scelgono chi colpire avranno regole",
-      "url": "https://iwillnotlookaway.org/s/it/nd-armi-autonome-ginevra.html",
-      "date": "12 novembre 2026",
-      "category": "Attualità"
-    },
-    {
-      "title": "Le regole che hanno scritto: come gli Stati Uniti costruirono l'ordine del 1945, e le prime eccezioni",
-      "url": "https://iwillnotlookaway.org/s/it/nd-regole-che-hanno-scritto.html",
-      "date": "10 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Israele dopo il voto: la maggioranza che non sa governare, il voto arabo sotto accusa, le elezioni palestinesi rinviate",
-      "url": "https://iwillnotlookaway.org/s/it/nd-elezioni-israele-2026.html",
-      "date": "10 novembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 84,
+    "analisi": 92,
     "attualita": 28,
     "opinioni": 23,
-    "fonti": 1015,
+    "fonti": 1043,
     "lingue": 11
   }
 }
