@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-02T00:42:08Z",
+  "generated_at": "2026-12-03T05:53:49Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "La Nigeria al voto: cento milioni di elettori, meno occhi europei",
+      "url": "https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html",
+      "date": "2 dicembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "Prima di cominciare: chi scrive, e come",
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-premessa.html",
@@ -55,20 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-awa-arariboia.html",
       "date": "22 novembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Nove arsenali, un trattato e un silenzio: la Corea del Nord dopo Shenzhen",
-      "url": "https://iwillnotlookaway.org/s/it/nd-nove-arsenali.html",
-      "date": "21 novembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 92,
+    "analisi": 93,
     "attualita": 28,
     "opinioni": 23,
-    "fonti": 1043,
+    "fonti": 1061,
     "lingue": 11
   }
 }
