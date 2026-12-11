@@ -1,7 +1,37 @@
 {
-  "generated_at": "2026-12-10T21:36:46Z",
+  "generated_at": "2026-12-11T22:39:08Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Le voci senza nome",
+      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html",
+      "date": "11 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "I fatti, e chi li giudica",
+      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.html",
+      "date": "11 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "A chi conviene?",
+      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.html",
+      "date": "11 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "Hamas, e chi lo ha lasciato crescere",
+      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-hamas.html",
+      "date": "11 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "Chi decide, e con quali parole",
+      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-chi-decide.html",
+      "date": "11 dicembre 2026",
+      "category": "Opinione"
+    },
     {
       "title": "La Nigeria al voto: cento milioni di elettori, meno occhi europei",
       "url": "https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html",
@@ -31,44 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-quattro-secoli-ottomani.html",
       "date": "29 novembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Promesse incrociate: come nacque il conflitto (1881–1922)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-promesse-incrociate.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Due nazionalismi, un Mandato (1922–1939)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-due-nazionalismi.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Dalla Shoah alla partizione (1939–1947)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dalla-shoah-alla-partizione.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "1948: Indipendenza e Nakba (1947–1949)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-1948-indipendenza-e-nakba.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Gli Awá di Arariboia e il dovere di proteggere chi non vuole essere trovato",
-      "url": "https://iwillnotlookaway.org/s/it/nd-awa-arariboia.html",
-      "date": "22 novembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 93,
     "attualita": 28,
-    "opinioni": 23,
-    "fonti": 1061,
+    "opinioni": 28,
+    "fonti": 1076,
     "lingue": 11
   }
 }
