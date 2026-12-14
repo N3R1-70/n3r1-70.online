@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-13T20:36:10Z",
+  "generated_at": "2026-12-14T23:53:07Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "In quale stanza nasce una guerra?",
+      "url": "https://iwillnotlookaway.org/s/it/op-in-quale-stanza-nasce-una-guerra.html",
+      "date": "14 dicembre 2026",
+      "category": "Opinione"
+    },
     {
       "title": "Le voci senza nome",
       "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html",
@@ -55,20 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dopo-roma.html",
       "date": "29 novembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Quattro secoli ottomani: la terra, la diaspora e chi «c'era prima» (1517–1881)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-quattro-secoli-ottomani.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 93,
     "attualita": 28,
-    "opinioni": 28,
-    "fonti": 1076,
+    "opinioni": 29,
+    "fonti": 1107,
     "lingue": 11
   }
 }
