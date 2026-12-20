@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-19T11:13:21Z",
+  "generated_at": "2026-12-20T11:22:23Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Camp David 2000: la pace mancata (1996–2001)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-camp-david-2000.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Oslo: la stretta di mano e i suoi nemici (1991–1996)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-oslo-la-stretta-di-mano.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Il Libano e la prima intifada (1980–1990)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-libano-e-prima-intifada.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "L'occupazione e la pace con l'Egitto (1967–1979)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-occupazione-e-pace-con-egitto.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Sei giorni che durano ancora (1957–1967)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-sei-giorni.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
+    {
+      "title": "Dopo la guerra: chi resta, chi arriva (1949–1956)",
+      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dopo-la-guerra.html",
+      "date": "20 dicembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "In quale stanza nasce una guerra?",
       "url": "https://iwillnotlookaway.org/s/it/op-in-quale-stanza-nasce-una-guerra.html",
@@ -25,50 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.html",
       "date": "11 dicembre 2026",
       "category": "Opinione"
-    },
-    {
-      "title": "Hamas, e chi lo ha lasciato crescere",
-      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-hamas.html",
-      "date": "11 dicembre 2026",
-      "category": "Opinione"
-    },
-    {
-      "title": "Chi decide, e con quali parole",
-      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-chi-decide.html",
-      "date": "11 dicembre 2026",
-      "category": "Opinione"
-    },
-    {
-      "title": "La Nigeria al voto: cento milioni di elettori, meno occhi europei",
-      "url": "https://iwillnotlookaway.org/s/it/nd-nigeria-al-voto.html",
-      "date": "2 dicembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Prima di cominciare: chi scrive, e come",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-premessa.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Canaan, Israele e Giuda: che cosa sappiamo dell'antichità (XIV secolo a.C. – 135 d.C.)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-antichita.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Dopo Roma: la terra e la diaspora (135–1517)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dopo-roma.html",
-      "date": "29 novembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 93,
+    "analisi": 99,
     "attualita": 28,
     "opinioni": 29,
-    "fonti": 1107,
+    "fonti": 1120,
     "lingue": 11
   }
 }
