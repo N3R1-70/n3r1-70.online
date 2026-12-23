@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-22T13:10:39Z",
+  "generated_at": "2026-12-23T12:52:12Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Tornare dove? La sentenza sui rohingya e la terra che il Myanmar non controlla più",
+      "url": "https://iwillnotlookaway.org/s/it/nd-rohingya-tornare-dove.html",
+      "date": "22 dicembre 2026",
+      "category": "Attualità"
+    },
     {
       "title": "Camp David 2000: la pace mancata (1996–2001)",
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-camp-david-2000.html",
@@ -55,20 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.html",
       "date": "11 dicembre 2026",
       "category": "Opinione"
-    },
-    {
-      "title": "A chi conviene?",
-      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-a-chi-conviene.html",
-      "date": "11 dicembre 2026",
-      "category": "Opinione"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 99,
-    "attualita": 28,
+    "attualita": 29,
     "opinioni": 29,
-    "fonti": 1120,
+    "fonti": 1125,
     "lingue": 11
   }
 }
