@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-23T12:52:12Z",
+  "generated_at": "2026-12-24T12:56:28Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Stato fallito",
+      "url": "https://iwillnotlookaway.org/s/it/op-cuba-stato-fallito.html",
+      "date": "23 dicembre 2026",
+      "category": "Opinione"
+    },
     {
       "title": "Tornare dove? La sentenza sui rohingya e la terra che il Myanmar non controlla più",
       "url": "https://iwillnotlookaway.org/s/it/nd-rohingya-tornare-dove.html",
@@ -55,20 +61,14 @@
       "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html",
       "date": "11 dicembre 2026",
       "category": "Opinione"
-    },
-    {
-      "title": "I fatti, e chi li giudica",
-      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-i-fatti.html",
-      "date": "11 dicembre 2026",
-      "category": "Opinione"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 99,
     "attualita": 29,
-    "opinioni": 29,
-    "fonti": 1125,
+    "opinioni": 30,
+    "fonti": 1136,
     "lingue": 11
   }
 }
