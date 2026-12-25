@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-24T12:56:28Z",
+  "generated_at": "2026-12-25T12:49:30Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Quando la legge nomina una religione",
+      "url": "https://iwillnotlookaway.org/s/it/nd-quando-la-legge-nomina-una-religione.html",
+      "date": "25 dicembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "Stato fallito",
       "url": "https://iwillnotlookaway.org/s/it/op-cuba-stato-fallito.html",
@@ -55,17 +61,11 @@
       "url": "https://iwillnotlookaway.org/s/it/op-in-quale-stanza-nasce-una-guerra.html",
       "date": "14 dicembre 2026",
       "category": "Opinione"
-    },
-    {
-      "title": "Le voci senza nome",
-      "url": "https://iwillnotlookaway.org/s/it/op-chi-parla-le-voci.html",
-      "date": "11 dicembre 2026",
-      "category": "Opinione"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 99,
+    "analisi": 100,
     "attualita": 29,
     "opinioni": 30,
     "fonti": 1136,
