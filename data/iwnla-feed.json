@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-26T12:06:18Z",
+  "generated_at": "2026-12-27T12:20:41Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "L'utopia della condivisione",
+      "url": "https://iwillnotlookaway.org/s/it/op-utopia-della-condivisione.html",
+      "date": "27 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "Mozambico, la strage di Namuno: chi controlla i soldati?",
+      "url": "https://iwillnotlookaway.org/s/it/nd-mozambico-namuno.html",
+      "date": "26 dicembre 2026",
+      "category": "Attualità"
+    },
     {
       "title": "Quando la legge nomina una religione",
       "url": "https://iwillnotlookaway.org/s/it/nd-quando-la-legge-nomina-una-religione.html",
@@ -49,25 +61,13 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-sei-giorni.html",
       "date": "20 dicembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Dopo la guerra: chi resta, chi arriva (1949–1956)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-dopo-la-guerra.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "In quale stanza nasce una guerra?",
-      "url": "https://iwillnotlookaway.org/s/it/op-in-quale-stanza-nasce-una-guerra.html",
-      "date": "14 dicembre 2026",
-      "category": "Opinione"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 100,
-    "attualita": 29,
-    "opinioni": 30,
+    "attualita": 30,
+    "opinioni": 31,
     "fonti": 1136,
     "lingue": 11
   }
