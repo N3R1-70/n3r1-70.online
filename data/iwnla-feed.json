@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-27T12:20:41Z",
+  "generated_at": "2026-12-28T15:04:55Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Se lo fa chi ha scritto le regole",
+      "url": "https://iwillnotlookaway.org/s/it/nd-se-lo-fa-chi-ha-scritto-le-regole.html",
+      "date": "28 dicembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "L'utopia della condivisione",
       "url": "https://iwillnotlookaway.org/s/it/op-utopia-della-condivisione.html",
@@ -55,17 +61,11 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-occupazione-e-pace-con-egitto.html",
       "date": "20 dicembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Sei giorni che durano ancora (1957–1967)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-sei-giorni.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 100,
+    "analisi": 101,
     "attualita": 30,
     "opinioni": 31,
     "fonti": 1136,
