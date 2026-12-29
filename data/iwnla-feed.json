@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-28T15:04:55Z",
+  "generated_at": "2026-12-29T14:12:44Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "Chi governa la Somalia, e chi ne beneficia",
+      "url": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.html",
+      "date": "28 dicembre 2026",
+      "category": "Analisi"
+    },
     {
       "title": "Se lo fa chi ha scritto le regole",
       "url": "https://iwillnotlookaway.org/s/it/nd-se-lo-fa-chi-ha-scritto-le-regole.html",
@@ -55,17 +61,11 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-libano-e-prima-intifada.html",
       "date": "20 dicembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "L'occupazione e la pace con l'Egitto (1967–1979)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-occupazione-e-pace-con-egitto.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
-    "analisi": 101,
+    "analisi": 102,
     "attualita": 30,
     "opinioni": 31,
     "fonti": 1136,
