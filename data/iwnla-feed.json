@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-29T14:12:44Z",
+  "generated_at": "2026-12-30T13:23:17Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "La parola che manca",
+      "url": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.html",
+      "date": "29 dicembre 2026",
+      "category": "Opinione"
+    },
+    {
+      "title": "Cuba, le bombe sull'Avana: quando un drone non basta a fare una guerra",
+      "url": "https://iwillnotlookaway.org/s/it/nd-cuba-attacco.html",
+      "date": "29 dicembre 2026",
+      "category": "Attualità"
+    },
     {
       "title": "Chi governa la Somalia, e chi ne beneficia",
       "url": "https://iwillnotlookaway.org/s/it/nd-chi-governa-la-somalia.html",
@@ -49,25 +61,13 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-camp-david-2000.html",
       "date": "20 dicembre 2026",
       "category": "Analisi"
-    },
-    {
-      "title": "Oslo: la stretta di mano e i suoi nemici (1991–1996)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-oslo-la-stretta-di-mano.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
-    },
-    {
-      "title": "Il Libano e la prima intifada (1980–1990)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-libano-e-prima-intifada.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 102,
-    "attualita": 30,
-    "opinioni": 31,
+    "attualita": 31,
+    "opinioni": 32,
     "fonti": 1136,
     "lingue": 11
   }
