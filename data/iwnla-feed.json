@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-30T13:23:17Z",
+  "generated_at": "2026-12-31T13:39:29Z",
   "source": "https://iwillnotlookaway.org/feed.xml",
   "items": [
+    {
+      "title": "L'UNIFIL lascia il Libano: chi conterà le violazioni?",
+      "url": "https://iwillnotlookaway.org/s/it/nd-unifil-fine-mandato.html",
+      "date": "30 dicembre 2026",
+      "category": "Attualità"
+    },
     {
       "title": "La parola che manca",
       "url": "https://iwillnotlookaway.org/s/it/op-la-parola-che-manca.html",
@@ -55,18 +61,12 @@
       "url": "https://iwillnotlookaway.org/s/it/nd-rohingya-tornare-dove.html",
       "date": "22 dicembre 2026",
       "category": "Attualità"
-    },
-    {
-      "title": "Camp David 2000: la pace mancata (1996–2001)",
-      "url": "https://iwillnotlookaway.org/s/it/nd-una-terra-camp-david-2000.html",
-      "date": "20 dicembre 2026",
-      "category": "Analisi"
     }
   ],
   "stats": {
     "manifesti": 9,
     "analisi": 102,
-    "attualita": 31,
+    "attualita": 32,
     "opinioni": 32,
     "fonti": 1136,
     "lingue": 11
